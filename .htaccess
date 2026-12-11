@@ -1,0 +1,25 @@
+# ロリポップに置くときの設定
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# 今の公式サイトの古い URL を、新しい URL へ（大文字・小文字を区別する）
+RewriteRule ^(Top|top)/?$ / [R=301,L]
+RewriteRule ^(About|Profile|profile)/?$ /about [R=301,L]
+RewriteRule ^Event/?$ /event [R=301,L]
+RewriteRule ^Discography/?$ /discography [R=301,L]
+RewriteRule ^shop/?$ /discography [R=301,L]
+RewriteRule ^News/?$ /news [R=301,L]
+RewriteRule ^Contact/?$ /contact [R=301,L]
+RewriteRule ^Epiphany/?$ /epiphany [R=301,L]
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/x-javascript application/json application/xml text/xml image/svg+xml
+</IfModule>
+
+<IfModule mod_headers.c>
+<FilesMatch "\.(js|css)$">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+</IfModule>

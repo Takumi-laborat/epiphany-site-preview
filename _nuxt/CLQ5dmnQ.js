@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=e=>Math.max(1,Math.ceil(e/14));function t(e,t){let n=t*3+(t-1),r=Math.min(1,Math.max(0,e))*n;for(let e=0;e<t;e++){if(r<3)return{room:e,turn:r/3,stairs:0};if(r-=3,e<t-1&&r<1)return{room:e,turn:1,stairs:+r};--r}return{room:t-1,turn:1,stairs:0}}var n=e=>Math.max(.3,.9-(e.room+e.stairs)*.2);export{e as n,t as r,n as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Dt as e}from"./Df9toofX.js";import{bt as t,ct as n,it as r}from"#entry";function i(i,a){let{state:o,mode:s}=e();n(()=>{let e=!history.state?.back,n=t(()=>o.value.ready,t=>{t&&(s.value===`museum`&&a(e)&&(o.value.dialog=i),r(()=>n()))},{immediate:!0})})}export{i as t};
