@@ -1,0 +1,6 @@
+# 試作の段階では、検索に載せない。公開のときは次の 2 行を「Allow: /」に変え、
+# nuxt.config.ts の robots の meta（noindex）も外す
+User-agent: *
+Disallow: /
+
+Sitemap: https://epiphany-official.com/sitemap.xml

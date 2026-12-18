@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{kt as e}from"./BUts2pKR.js";import{rt as t,st as n,yt as r}from"#entry";function i(i,a){let{state:o,mode:s}=e();n(()=>{let e=!history.state?.back,n=r(()=>o.value.ready,r=>{r&&(s.value===`museum`&&a(e)&&(o.value.dialog=i),t(()=>n()))},{immediate:!0})})}export{i as t};
